@@ -5,6 +5,7 @@ $schema: "../../.moon/cache/schemas/project.json"
 layer: library
 language: "typescript"
 tags:
+  - vitest
   - node_runtime
 
 project:

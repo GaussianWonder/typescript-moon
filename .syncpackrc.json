@@ -1,4 +1,12 @@
 {
+  "source": [
+    "package.json",
+    "apps/*/package.json",
+    "packages/*/package.json",
+    "infra/*/package.json",
+    "tests/*/package.json",
+    "templates/*/package.json"
+  ],
   "semverGroups": [
     {
       "range": "^",

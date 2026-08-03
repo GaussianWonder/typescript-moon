@@ -12,5 +12,8 @@
       "types": "./dist/index.d.mts"
     }
   },
-  "dependencies": {}
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
 }

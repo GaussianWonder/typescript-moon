@@ -7,9 +7,14 @@
   "author": "{{ author }}",
   "license": "{{ license }}",
   "dependencies": {},
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  },
   "tsdown": {
     "deps": {
-      "alwaysBundle": ["**"]
+      "alwaysBundle": [
+        "**"
+      ]
     }
   }
 }
