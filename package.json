@@ -4,13 +4,13 @@
   "version": "0.0.1",
   "author": "Virghileanu Teodor <teo.virghi@gmail.com> (https://github.com/GaussianWonder)",
   "devDependencies": {
-    "@biomejs/biome": "^2.5.1",
-    "@types/node": "^26.0.1",
+    "@biomejs/biome": "^2.5.6",
+    "@types/node": "^26.1.2",
     "syncpack": "^15.3.2",
     "tsconfig-moon": "^1.4.2",
-    "tsdown": "^0.22.0-beta.3",
-    "tsx": "^4.22.4",
-    "typescript": "^6.0.3"
+    "tsdown": "^0.23.0-beta.2",
+    "tsx": "^4.23.4",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": "26.4.0"
